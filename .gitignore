@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / Vue / Electron
+node_modules/
+dist/
+dist-electron/
+out/
+release/
+*.log
+
+# Окружение / IDE
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
