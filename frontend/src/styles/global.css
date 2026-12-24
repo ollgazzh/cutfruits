@@ -1,0 +1,68 @@
+
+:root {
+  /* Основная палитра */
+  --color-background: #101f19;
+  --color-background-dark: #0c1914;
+  --color-surface: #14251d;
+  --color-surface-light: #1d3428;
+
+  /* Основные цвета */
+  --color-cream: #f5e8cb;
+  --color-cream-dark: #d3cbb5;
+  --color-gold: #c49a56;
+  --color-gold-light: #e3b967;
+  --color-red: #c94c3e;
+  --color-red-dark: #922c27;
+  --color-green: #284b36;
+
+  /* Дополнительные цвета */
+  --color-muted: #b9b9a7;
+  --color-border: #927849;
+
+  /* Шрифты */
+  --font-main: 'Trebuchet MS', sans-serif;
+  --font-heading: Georgia, serif;
+
+  /* Скругления */
+  --radius-small: 8px;
+  --radius-medium: 14px;
+  --radius-large: 24px;
+  --radius-round: 50px;
+
+  /* Переходы */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+/* Базовые настройки */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-cream);
+  font-family: var(--font-main);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
