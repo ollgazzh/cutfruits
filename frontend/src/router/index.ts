@@ -1,10 +1,10 @@
-
 import { createRouter, createWebHistory } from 'vue-router'
 
 import HomeView from '../views/HomeView.vue'
 import LoginView from '../views/LoginView.vue'
 import RegisterView from '../views/RegisterView.vue'
 import ProfileView from '../views/ProfileView.vue'
+import RulesView from '../views/RulesView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -25,6 +25,10 @@ const router = createRouter({
       path: '/profile',
       component: ProfileView,
       meta: { requiresAuth: true },
+    },
+    {
+      path: '/rules',
+      component: RulesView,
     },
   ],
 })

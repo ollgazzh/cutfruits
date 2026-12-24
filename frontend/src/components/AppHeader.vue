@@ -25,9 +25,9 @@ const emit = defineEmits<{
         ♛ Лидеры
       </button>
 
-      <button class="nav-link" @click="emit('comingSoon', 'Правила')">
+      <RouterLink to="/rules" class="nav-link">
         ▤ Правила
-      </button>
+      </RouterLink>
     </nav>
 
     <div class="account">
